@@ -1,6 +1,6 @@
 # Daylight: studio website
 
-The site has a time of day. Drag the sun on the home page and the shadows, colours and heading widths follow. Visitors combine filters for type, material and technology, and slide from model to simulation to finished building.
+The site has a time of day. Drag the sun on the home page and the shadows and colours follow, and the Persian headings are drawn out with kashida. Visitors combine filters for type, material and technology, and slide from model to simulation to finished building.
 
 ## See it
 
@@ -11,6 +11,12 @@ To run a local server instead (needs [Node.js](https://nodejs.org) 18 or newer):
     npm start
 
 Then open http://localhost:4000.
+
+## Language
+
+The site is in Persian and reads right to left. Project text, contact details and services are in `content/`. Menu labels, buttons and page headings are in `templates/daylight/pages.js`. Years follow the Solar Hijri calendar.
+
+The English version is the first commit of this repository.
 
 ## Replace the sample content
 
@@ -54,4 +60,4 @@ Upload the contents of `dist/daylight` to any static host.
 
 ## Credits
 
-The font, Archivo, is included and open source (SIL Open Font License). Sample pictures and text were made for this repository. Sources of ideas are in `INSPIRATION.md`.
+The fonts are included and open source (SIL Open Font License): Lalezar for headings and Vazirmatn for text. Sample pictures and text were made for this repository. Sources of ideas are in `INSPIRATION.md`.

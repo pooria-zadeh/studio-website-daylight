@@ -76,16 +76,20 @@ void main(){
     gl.uniform3fv(loc.lo, BOXES.flatMap(b => b.slice(0, 3))); gl.uniform3fv(loc.hi, BOXES.flatMap(b => b.slice(3)));
   } else { canvas.hidden = true; hero.querySelector('.poster').hidden = false; }
 
+  const words = hero.querySelectorAll('[data-k]');
+  let lastReach = -1;
   const draw = () => {
     const h = +range.value, k = (h - 5.5) / 15, [field, ink, lit, shade, gshade] = at(h);
     const alt = Math.sin(Math.PI * k);
     hero.style.setProperty('--field', css(field)); hero.style.setProperty('--ink', css(ink));
     document.body.style.setProperty('--ink', css(ink));
-    hero.style.setProperty('--w', 125 - 59 * Math.pow(Math.max(0, alt), 1.4) + '%');
+    // Kashida: the headline is drawn out as the sun gets lower
+    const reach = Math.round(7 * Math.pow(1 - Math.max(0, alt), 1.1));
+    if (reach !== lastReach) { lastReach = reach; words.forEach(w => { w.textContent = w.dataset.k.replace('|', 'ـ'.repeat(reach)); }); }
     sky.style.setProperty('--sx', k * 100 + '%');
     sky.style.setProperty('--sy', (112 - 2 * 204 * k * (1 - k)) / 1.2 + '%');
     const m = Math.round(h * 12) * 5;
-    range.setAttribute('aria-valuetext', `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`);
+    range.setAttribute('aria-valuetext', `${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`.replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]));
     if (touched) out.textContent = range.getAttribute('aria-valuetext');
     if (!prog) return;
     const w = canvas.clientWidth, hh = canvas.clientHeight, narrow = w < 860;

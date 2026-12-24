@@ -32,7 +32,7 @@ if (filters) {
       const ok = Object.entries(picked).every(([k, v]) => v.some(x => r.dataset[k].split(' ').includes(x)));
       r.hidden = !ok; n += ok;
     });
-    status.textContent = n === 1 ? '1 project' : n + ' projects';
+    status.textContent = n.toLocaleString('fa-IR') + ' پروژه';
     reset.hidden = !Object.keys(picked).length;
     empty.hidden = n > 0;
   };
@@ -47,11 +47,11 @@ const form = document.querySelector('[data-form]');
 if (form) form.addEventListener('submit', async ev => {
   ev.preventDefault();
   const status = form.querySelector('.status'), url = form.getAttribute('action');
-  if (!url) { status.textContent = 'This form is not connected yet. Set "formEndpoint" in content/site.json to receive requests.'; return; }
-  status.textContent = 'Sending your request';
+  if (!url) { status.textContent = 'این فرم هنوز وصل نشده است. برای دریافت درخواست‌ها، formEndpoint را در فایل content/site.json تنظیم کنید.'; return; }
+  status.textContent = 'در حال ارسال درخواست';
   try {
     const res = await fetch(url, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
     if (!res.ok) throw new Error(res.status);
-    form.reset(); status.textContent = 'Request sent. We will reply by email.';
-  } catch (err) { status.textContent = 'The request was not sent. Check your connection and try again, or email us.'; }
+    form.reset(); status.textContent = 'درخواست ارسال شد. با ایمیل پاسخ می‌دهیم.';
+  } catch (err) { status.textContent = 'درخواست ارسال نشد. اتصال اینترنت را بررسی و دوباره تلاش کنید، یا به ما ایمیل بزنید.'; }
 });

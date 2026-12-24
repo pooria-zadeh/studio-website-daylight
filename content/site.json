@@ -1,49 +1,146 @@
 {
-  "name": "Your Studio",
-  "tagline": "Architecture and engineering",
+  "name": "استودیوی شما",
+  "tagline": "معماری و مهندسی",
   "email": "hello@example.com",
-  "phone": "+00 000 000 000",
-  "address": ["Street name 00", "Postcode, City"],
-  "hours": "Monday to Friday, 9:00 to 17:30",
+  "phone": "+98 00 0000 0000",
+  "address": [
+    "نام خیابان، پلاک ۰۰",
+    "شهر، کد پستی"
+  ],
+  "hours": "شنبه تا چهارشنبه، ۹:۰۰ تا ۱۷:۳۰",
   "formEndpoint": "",
-  "sampleNotice": "Sample site: the projects, pictures, people and contact details are placeholders.",
+  "sampleNotice": "این سایت نمونه است: پروژه‌ها، تصویرها، افراد و اطلاعات تماس واقعی نیستند.",
   "categories": {
-    "house": { "one": "House", "many": "Houses", "intro": "Private homes, from a first look at the plot to the day you get the keys." },
-    "apartment": { "one": "Apartment", "many": "Apartments", "intro": "Shared buildings where every flat still gets its own light, air and privacy." },
-    "commercial": { "one": "Commercial", "many": "Commercial", "intro": "Offices, markets and showrooms that have to work hard from opening day." },
-    "interior": { "one": "Interior", "many": "Interiors", "intro": "Rooms rebuilt from the inside: joinery, light, acoustics and finishes." }
+    "house": {
+      "one": "خانه",
+      "many": "خانه‌ها",
+      "intro": "خانه‌های شخصی؛ از اولین بازدید زمین تا روزی که کلید را تحویل می‌گیرید."
+    },
+    "apartment": {
+      "one": "آپارتمان",
+      "many": "آپارتمان‌ها",
+      "intro": "ساختمان‌هایی مشترک که در آن‌ها هر واحد نور، هوا و حریم خودش را دارد."
+    },
+    "commercial": {
+      "one": "تجاری",
+      "many": "تجاری",
+      "intro": "دفترها، بازارها و نمایشگاه‌هایی که از روز اول باید خوب کار کنند."
+    },
+    "interior": {
+      "one": "فضای داخلی",
+      "many": "فضاهای داخلی",
+      "intro": "فضاهایی که از درون بازسازی شده‌اند: نجاری، نور، صدا و پرداخت نهایی."
+    }
   },
   "materials": {
-    "timber": "Timber", "brick": "Brick", "concrete": "Concrete", "stone": "Stone", "steel": "Steel", "glass": "Glass"
+    "timber": "چوب",
+    "brick": "آجر",
+    "concrete": "بتن",
+    "stone": "سنگ",
+    "steel": "فولاد",
+    "glass": "شیشه"
   },
   "technologies": {
-    "daylight": "Daylight simulation", "energy": "Energy modelling", "structure": "Structural analysis",
-    "wind": "Wind study", "acoustics": "Acoustic modelling", "bim": "BIM coordination"
+    "daylight": "شبیه‌سازی نور روز",
+    "energy": "مدل‌سازی انرژی",
+    "structure": "تحلیل سازه",
+    "wind": "مطالعه‌ی باد",
+    "acoustics": "مدل‌سازی صدا",
+    "bim": "مدل‌سازی BIM"
   },
   "services": [
-    { "title": "Consultation", "text": "Bring us a plot, a building or just a question. We visit, look at what is possible and tell you what it is likely to involve.", "get": ["Site visit and written summary", "Planning and budget risks", "A clear next step, even if it is not with us"] },
-    { "title": "Architectural design", "text": "We turn the brief into drawings and models you can walk through, and change them with you until the plan is right.", "get": ["Concept options with models", "Planning drawings", "Detailed construction drawings"] },
-    { "title": "Engineering", "text": "Structure and building services are designed by the same team, at the same table, so the beams and ducts are never a surprise.", "get": ["Structural design and calculations", "Heating, cooling and electrical design", "One coordinated BIM model"] },
-    { "title": "Simulation and testing", "text": "Before anything is built we test daylight, energy, wind and sound, then adjust the design to what the results show.", "get": ["Daylight and overheating studies", "Energy and comfort report", "Before and after comparison"] },
-    { "title": "Interior design", "text": "Joinery, lighting, colour and furniture drawn to the same level of detail as the building around them.", "get": ["Material and colour samples", "Joinery and lighting drawings", "Furniture schedule"] },
-    { "title": "Implementation", "text": "We appoint and manage the builders, check the work on site and hand over a building that matches the drawings.", "get": ["Contractor selection", "Weekly site inspections", "Handover file and aftercare visit"] }
+    {
+      "title": "مشاوره",
+      "text": "یک زمین، یک ساختمان یا فقط یک پرسش بیاورید. بازدید می‌کنیم، امکان‌ها را می‌سنجیم و می‌گوییم کار چه مسیری دارد.",
+      "get": [
+        "بازدید محل و گزارش کتبی",
+        "بررسی ریسک‌های مجوز و بودجه",
+        "یک قدم بعدیِ روشن، حتی اگر با ما نباشد"
+      ]
+    },
+    {
+      "title": "طراحی معماری",
+      "text": "خواسته‌های شما را به نقشه و مدلی تبدیل می‌کنیم که بتوانید در آن قدم بزنید، و آن‌قدر تغییرش می‌دهیم تا درست شود.",
+      "get": [
+        "چند گزینه‌ی اولیه همراه با ماکت",
+        "نقشه‌های لازم برای مجوز",
+        "نقشه‌های اجرایی با جزئیات"
+      ]
+    },
+    {
+      "title": "مهندسی",
+      "text": "سازه و تأسیسات را همان گروه و پشت همان میز طراحی می‌کند تا هیچ تیر و کانالی غافلگیرتان نکند.",
+      "get": [
+        "طراحی و محاسبات سازه",
+        "طراحی گرمایش، سرمایش و برق",
+        "یک مدل BIM هماهنگ"
+      ]
+    },
+    {
+      "title": "شبیه‌سازی و آزمون",
+      "text": "پیش از ساخت، نور روز، انرژی، باد و صدا را می‌آزماییم و طرح را بر اساس نتیجه‌ها اصلاح می‌کنیم.",
+      "get": [
+        "بررسی نور روز و گرمای بیش از حد",
+        "گزارش انرژی و آسایش",
+        "مقایسه‌ی پیش و پس از اصلاح"
+      ]
+    },
+    {
+      "title": "طراحی داخلی",
+      "text": "نجاری، نورپردازی، رنگ و مبلمان با همان دقتی طراحی می‌شوند که خودِ ساختمان.",
+      "get": [
+        "نمونه‌ی متریال و رنگ",
+        "نقشه‌های نجاری و نورپردازی",
+        "فهرست مبلمان"
+      ]
+    },
+    {
+      "title": "اجرا",
+      "text": "پیمانکار را انتخاب و مدیریت می‌کنیم، کار را در محل کنترل می‌کنیم و ساختمانی مطابق نقشه‌ها تحویل می‌دهیم.",
+      "get": [
+        "انتخاب پیمانکار",
+        "بازدید هفتگی از کارگاه",
+        "پرونده‌ی تحویل و بازدید پس از آن"
+      ]
+    }
   ],
   "about": {
-    "lead": "We are architects and engineers who share one desk, one model and one responsibility: that the finished building does what the drawings promised.",
+    "lead": "ما معمار و مهندسیم؛ با یک میز، یک مدل و یک مسئولیت مشترک: ساختمان همان باشد که نقشه‌ها قول داده‌اند.",
     "paragraphs": [
-      "Most projects pass from an architect to an engineer to a contractor, and something is lost each time. We keep the same people on a project from the first conversation to the last inspection.",
-      "Every design is simulated before it is built. We publish the simulation next to the photograph of the finished place, so you can judge for yourself how close we came."
+      "بیشتر پروژه‌ها از معمار به مهندس و از مهندس به پیمانکار می‌رسند و هر بار چیزی در راه گم می‌شود. ما از اولین گفت‌وگو تا آخرین بازدید، همان آدم‌ها را کنار پروژه نگه می‌داریم.",
+      "هر طرح پیش از ساخت شبیه‌سازی می‌شود. شبیه‌سازی را کنار تصویر نهایی می‌گذاریم تا خودتان ببینید چقدر به آن نزدیک شده‌ایم."
     ],
     "principles": [
-      { "title": "Test before building", "text": "Changing a model takes an afternoon. Changing a wall takes a month." },
-      { "title": "Few materials, used well", "text": "A short list of materials for each project, chosen for how they age and how they are repaired." },
-      { "title": "Say the cost early", "text": "Each design stage ends with an updated budget, before the next one starts." }
+      {
+        "title": "اول آزمایش، بعد ساخت",
+        "text": "تغییر یک مدل یک بعدازظهر زمان می‌برد و تغییر یک دیوار یک ماه."
+      },
+      {
+        "title": "متریال کم، استفاده‌ی درست",
+        "text": "برای هر پروژه فهرستی کوتاه از متریال‌ها، با توجه به اینکه چطور کهنه و چطور تعمیر می‌شوند."
+      },
+      {
+        "title": "هزینه را زود بگوییم",
+        "text": "هر مرحله‌ی طراحی با بودجه‌ی به‌روز تمام می‌شود، پیش از آنکه مرحله‌ی بعد آغاز شود."
+      }
     ],
     "team": [
-      { "name": "Name Surname", "role": "Principal architect" },
-      { "name": "Name Surname", "role": "Structural engineer" },
-      { "name": "Name Surname", "role": "Simulation lead" },
-      { "name": "Name Surname", "role": "Site manager" }
+      {
+        "name": "نام و نام خانوادگی",
+        "role": "معمار ارشد"
+      },
+      {
+        "name": "نام و نام خانوادگی",
+        "role": "مهندس سازه"
+      },
+      {
+        "name": "نام و نام خانوادگی",
+        "role": "مسئول شبیه‌سازی"
+      },
+      {
+        "name": "نام و نام خانوادگی",
+        "role": "مدیر کارگاه"
+      }
     ]
   }
 }

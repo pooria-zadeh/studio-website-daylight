@@ -12,11 +12,12 @@ const projects = read('projects.json').map(p => ({
   img: Object.fromEntries(Object.entries(p.images).map(([k, v]) => [k, `images/${v}`])),
 }));
 
+const fa = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]); // Persian digits
 const escape = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const groups = {
-  type: { label: 'Building type', field: 'category', prefix: 'projects', terms: Object.fromEntries(Object.entries(site.categories).map(([k, v]) => [k, v.many])) },
-  material: { label: 'Material', field: 'materials', prefix: 'material', terms: site.materials },
-  technology: { label: 'Technology', field: 'technologies', prefix: 'technology', terms: site.technologies },
+  type: { label: 'نوع ساختمان', field: 'category', prefix: 'projects', terms: Object.fromEntries(Object.entries(site.categories).map(([k, v]) => [k, v.many])) },
+  material: { label: 'متریال', field: 'materials', prefix: 'material', terms: site.materials },
+  technology: { label: 'فناوری', field: 'technologies', prefix: 'technology', terms: site.technologies },
 };
 for (const g of Object.values(groups)) {
   g.url = k => `${g.prefix}-${k}.html`;
@@ -31,7 +32,7 @@ for (const name of wanted) {
   fs.mkdirSync(out, { recursive: true });
   fs.cpSync(path.join(src, 'assets'), path.join(out, 'assets'), { recursive: true });
   fs.cpSync(path.join(root, 'content', 'images'), path.join(out, 'images'), { recursive: true });
-  const pages = require(path.join(src, 'pages.js'))({ site, projects, groups, escape });
+  const pages = require(path.join(src, 'pages.js'))({ site, projects, groups, escape, fa });
   for (const [file, html] of Object.entries(pages)) fs.writeFileSync(path.join(out, file), html.trim() + '\n');
   console.log(`${name}: ${Object.keys(pages).length} pages in dist/${name}`);
 }

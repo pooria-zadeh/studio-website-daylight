@@ -1,11 +1,11 @@
 [
   {
     "slug": "ridge-house",
-    "title": "Ridge House",
+    "title": "خانه‌ی یال",
     "category": "house",
-    "place": "Hill village",
-    "year": 2024,
-    "area": "168 m²",
+    "place": "روستای کوهپایه",
+    "year": "۱۴۰۳",
+    "area": "۱۶۸ متر مربع",
     "materials": [
       "timber",
       "stone",
@@ -17,16 +17,16 @@
       "energy"
     ],
     "services": [
-      "Architectural design",
-      "Engineering",
-      "Implementation"
+      "طراحی معماری",
+      "مهندسی",
+      "اجرا"
     ],
-    "summary": "A long timber house under one steel roof, set on a stone terrace.",
-    "brief": "A family of five wanted every main room to open to the garden without the house feeling like a corridor.",
-    "constraint": "The slope faces south-west, so large windows risked overheating the rooms on summer afternoons.",
-    "response": "We put the living space at the low end, deepened the eaves and moved the biggest window to the gable.",
-    "outcome": "The roof edge shades the glass when the sun is high and lets winter sun reach the back wall.",
-    "status": "Completed",
+    "summary": "خانه‌ای کشیده و چوبی زیر یک سقف فولادی، روی سکویی سنگی.",
+    "brief": "خانواده‌ای پنج‌نفره می‌خواست همه‌ی اتاق‌های اصلی به باغ باز شوند، بی‌آنکه خانه شبیه راهرو شود.",
+    "constraint": "شیب زمین رو به جنوب غربی است و پنجره‌های بزرگ در بعدازظهرهای تابستان اتاق‌ها را بیش از حد گرم می‌کردند.",
+    "response": "فضای نشیمن را در پایین شیب گذاشتیم، لبه‌ی سقف را عمیق‌تر کردیم و بزرگ‌ترین پنجره را به نمای کناری بردیم.",
+    "outcome": "لبه‌ی سقف در تابستان روی شیشه سایه می‌اندازد و در زمستان آفتاب را تا دیوار انتهایی راه می‌دهد.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "ridge-house/model.jpg",
       "simulation": "ridge-house/simulation.jpg",
@@ -36,11 +36,11 @@
   },
   {
     "slug": "court-house",
-    "title": "Court House",
+    "title": "خانه‌ی حیاط",
     "category": "house",
-    "place": "Edge of town",
-    "year": 2023,
-    "area": "214 m²",
+    "place": "حاشیه‌ی شهر",
+    "year": "۱۴۰۲",
+    "area": "۲۱۴ متر مربع",
     "materials": [
       "concrete",
       "glass",
@@ -52,16 +52,16 @@
       "wind"
     ],
     "services": [
-      "Consultation",
-      "Architectural design",
-      "Engineering"
+      "مشاوره",
+      "طراحی معماری",
+      "مهندسی"
     ],
-    "summary": "Pale walls folded around a private courtyard with a pool and a single tree.",
-    "brief": "The clients asked for a home with no windows facing the street and no dark rooms inside.",
-    "constraint": "Neighbours overlook the plot on three sides, and a steady wind crosses it from the west.",
-    "response": "The rooms wrap three sides of a courtyard. One wing is taller, which shelters the terrace and brings light in from above.",
-    "outcome": "Every room looks into the courtyard, and the street sees only a quiet wall with one opening.",
-    "status": "Completed",
+    "summary": "دیوارهایی روشن که دور حیاطی خصوصی، یک حوض و یک درخت پیچیده‌اند.",
+    "brief": "کارفرما خانه‌ای می‌خواست که پنجره‌ای رو به خیابان نداشته باشد و هیچ اتاقی هم تاریک نماند.",
+    "constraint": "همسایه‌ها از سه طرف به زمین دید دارند و باد غرب همیشه از آن می‌گذرد.",
+    "response": "اتاق‌ها سه طرف حیاط را گرفته‌اند. یک بخش بلندتر است تا حیاط را از باد نگه دارد و از بالا نور بیاورد.",
+    "outcome": "همه‌ی اتاق‌ها رو به حیاط‌اند و خیابان تنها دیواری آرام با یک بازشو می‌بیند.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "court-house/model.jpg",
       "simulation": "court-house/simulation.jpg",
@@ -71,11 +71,11 @@
   },
   {
     "slug": "cantilever-house",
-    "title": "Cantilever House",
+    "title": "خانه‌ی معلق",
     "category": "house",
-    "place": "Steep hillside",
-    "year": 2025,
-    "area": "236 m²",
+    "place": "دامنه‌ی پرشیب",
+    "year": "۱۴۰۴",
+    "area": "۲۳۶ متر مربع",
     "materials": [
       "concrete",
       "timber",
@@ -88,17 +88,17 @@
       "bim"
     ],
     "services": [
-      "Consultation",
-      "Architectural design",
-      "Engineering",
-      "Implementation"
+      "مشاوره",
+      "طراحی معماری",
+      "مهندسی",
+      "اجرا"
     ],
-    "summary": "A timber upper floor reaching six metres past the concrete storey below it.",
-    "brief": "The plot had a wide view but only a small area flat enough to build on.",
-    "constraint": "Digging into the slope would have cost more than the house, so the building had to touch the ground lightly.",
-    "response": "A concrete base carries a timber box stiffened by hidden steel frames. The overhang shelters the parking space.",
-    "outcome": "The living room floats over the drive and the hillside below was left as we found it.",
-    "status": "Completed",
+    "summary": "طبقه‌ای چوبی که شش متر از طبقه‌ی بتنی زیرش جلوتر آمده است.",
+    "brief": "زمین چشم‌اندازی باز داشت، اما فقط بخش کوچکی از آن برای ساختن هموار بود.",
+    "constraint": "خاک‌برداری در شیب گران‌تر از خود خانه تمام می‌شد؛ پس ساختمان باید سبک روی زمین می‌نشست.",
+    "response": "پایه‌ای بتنی جعبه‌ای چوبی را نگه می‌دارد که قاب‌های فولادی پنهان آن را محکم کرده‌اند. زیر پیش‌آمدگی جای پارک است.",
+    "outcome": "نشیمن بالای ورودی شناور است و دامنه‌ی زیر آن دست‌نخورده مانده است.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "cantilever-house/model.jpg",
       "simulation": "cantilever-house/simulation.jpg",
@@ -108,11 +108,11 @@
   },
   {
     "slug": "mill-lane",
-    "title": "Mill Lane Apartments",
+    "title": "آپارتمان‌های کوچه‌ی آسیاب",
     "category": "apartment",
-    "place": "Old mill district",
-    "year": 2022,
-    "area": "2,140 m²",
+    "place": "محله‌ی قدیمی آسیاب",
+    "year": "۱۴۰۱",
+    "area": "۲۱۴۰ متر مربع",
     "materials": [
       "brick",
       "steel",
@@ -124,16 +124,16 @@
       "bim"
     ],
     "services": [
-      "Architectural design",
-      "Engineering",
-      "Implementation"
+      "طراحی معماری",
+      "مهندسی",
+      "اجرا"
     ],
-    "summary": "Twenty-four flats above shops, in brick that matches the street around them.",
-    "brief": "The developer needed small, affordable flats that people would want to stay in.",
-    "constraint": "The lane is narrow and busy, so noise and low light were the main problems on the first two floors.",
-    "response": "Deep brick reveals cut the street noise, and balconies are staggered so none shades the window below.",
-    "outcome": "Shops keep the ground floor lit in the evening and each flat has its own outdoor space.",
-    "status": "Completed",
+    "summary": "بیست‌وچهار واحد بالای چند مغازه، با آجری هماهنگ با خیابان.",
+    "brief": "سازنده واحدهایی کوچک و مقرون‌به‌صرفه می‌خواست که مردم دوست داشته باشند در آن‌ها بمانند.",
+    "constraint": "کوچه باریک و شلوغ است؛ صدا و کم‌نوری مشکل اصلی دو طبقه‌ی اول بود.",
+    "response": "پنجره‌ها را در عمق دیوار آجری نشاندیم تا صدا کم شود و بالکن‌ها را جابه‌جا چیدیم تا روی پنجره‌ی پایینی سایه نیندازند.",
+    "outcome": "مغازه‌ها شب‌ها طبقه‌ی همکف را روشن نگه می‌دارند و هر واحد فضای باز خودش را دارد.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "mill-lane/model.jpg",
       "simulation": "mill-lane/simulation.jpg",
@@ -143,11 +143,11 @@
   },
   {
     "slug": "harbour-terraces",
-    "title": "Harbour Terraces",
+    "title": "تراس‌های بندر",
     "category": "apartment",
-    "place": "Waterfront",
-    "year": 2024,
-    "area": "4,860 m²",
+    "place": "کنار آب",
+    "year": "۱۴۰۳",
+    "area": "۴۸۶۰ متر مربع",
     "materials": [
       "concrete",
       "glass",
@@ -159,16 +159,16 @@
       "structure"
     ],
     "services": [
-      "Consultation",
-      "Architectural design",
-      "Engineering"
+      "مشاوره",
+      "طراحی معماری",
+      "مهندسی"
     ],
-    "summary": "Six storeys that step back from the water, giving each home a planted terrace.",
-    "brief": "The city wanted homes on the quay without a wall of building between the old town and the harbour.",
-    "constraint": "Wind off the water made the first terrace layout uncomfortable for much of the year.",
-    "response": "Each floor steps back and sideways. Planters along the edge slow the wind at sitting height.",
-    "outcome": "The profile follows the hill behind it, and the public path along the quay stays in the sun.",
-    "status": "Completed",
+    "summary": "شش طبقه که پله‌پله از آب فاصله می‌گیرند و به هر خانه تراسی سبز می‌دهند.",
+    "brief": "شهر می‌خواست کنار اسکله خانه بسازد، بی‌آنکه دیواری میان بافت قدیم و بندر بکشد.",
+    "constraint": "باد دریا نخستین چیدمان تراس‌ها را در بیشتر سال ناراحت می‌کرد.",
+    "response": "هر طبقه کمی عقب و کمی به کنار رفته است. گلدان‌های لبه، باد را در ارتفاع نشستن آرام می‌کنند.",
+    "outcome": "خط ساختمان از تپه‌ی پشت سرش پیروی می‌کند و پیاده‌راه اسکله آفتابی می‌ماند.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "harbour-terraces/model.jpg",
       "simulation": "harbour-terraces/simulation.jpg",
@@ -178,11 +178,11 @@
   },
   {
     "slug": "canal-tower",
-    "title": "Canal Tower",
+    "title": "برج کانال",
     "category": "apartment",
-    "place": "Canal side",
-    "year": 2025,
-    "area": "3,320 m²",
+    "place": "کنار کانال",
+    "year": "۱۴۰۴",
+    "area": "۳۳۲۰ متر مربع",
     "materials": [
       "timber",
       "brick",
@@ -194,16 +194,16 @@
       "wind"
     ],
     "services": [
-      "Architectural design",
-      "Engineering",
-      "Implementation"
+      "طراحی معماری",
+      "مهندسی",
+      "اجرا"
     ],
-    "summary": "Nine floors of flats behind a screen of timber fins that shifts from storey to storey.",
-    "brief": "A narrow site beside the canal had room for a tall building with a small footprint.",
-    "constraint": "The lower floors needed privacy from the towpath and the upper floors needed shade.",
-    "response": "The fins are spaced by simulation: close together where the sun or the public is a problem, open where the view matters.",
-    "outcome": "No two floors have the same pattern, yet the whole screen uses one standard timber section.",
-    "status": "Completed",
+    "summary": "نه طبقه آپارتمان پشت پرده‌ای از پره‌های چوبی که در هر طبقه جابه‌جا می‌شوند.",
+    "brief": "زمین باریک کنار کانال جای ساختمانی بلند با سطح اشغال کم بود.",
+    "constraint": "طبقه‌های پایین به حریم نیاز داشتند و طبقه‌های بالا به سایه.",
+    "response": "فاصله‌ی پره‌ها را شبیه‌سازی تعیین کرد: فشرده در برابر آفتاب و رهگذر، و باز رو به چشم‌انداز.",
+    "outcome": "الگوی هیچ دو طبقه‌ای یکسان نیست، با این حال همه‌ی پره‌ها از یک مقطع چوبی استاندارد ساخته شده‌اند.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "canal-tower/model.jpg",
       "simulation": "canal-tower/simulation.jpg",
@@ -213,11 +213,11 @@
   },
   {
     "slug": "foundry-offices",
-    "title": "Foundry Offices",
+    "title": "دفترهای ریخته‌گری",
     "category": "commercial",
-    "place": "Former foundry yard",
-    "year": 2023,
-    "area": "5,100 m²",
+    "place": "محوطه‌ی ریخته‌گری قدیم",
+    "year": "۱۴۰۲",
+    "area": "۵۱۰۰ متر مربع",
     "materials": [
       "steel",
       "glass",
@@ -230,16 +230,16 @@
       "bim"
     ],
     "services": [
-      "Architectural design",
-      "Engineering",
-      "Implementation"
+      "طراحی معماری",
+      "مهندسی",
+      "اجرا"
     ],
-    "summary": "Four open floors held up by a painted steel frame on the outside of the building.",
-    "brief": "The tenant wanted floors without columns, so teams could rearrange desks without calling a builder.",
-    "constraint": "The old foundry slab could only carry loads along its edges.",
-    "response": "The structure moved outside. An exposed frame lands on the slab edge and doubles as a support for shading and planting.",
-    "outcome": "The floors are clear from side to side and the frame gives the yard back its industrial scale.",
-    "status": "Completed",
+    "summary": "چهار طبقه‌ی باز که اسکلت فولادی رنگی بیرون ساختمان آن‌ها را نگه می‌دارد.",
+    "brief": "کارفرما طبقه‌هایی بدون ستون می‌خواست تا گروه‌ها بتوانند میزها را خودشان جابه‌جا کنند.",
+    "constraint": "کف قدیمی کارگاه فقط در لبه‌ها توان باربری داشت.",
+    "response": "سازه را به بیرون بردیم. اسکلت روی لبه‌ی کف می‌نشیند و سایه‌بان و گیاه را هم نگه می‌دارد.",
+    "outcome": "طبقه‌ها از یک سر تا سر دیگر بازند و اسکلت، حس صنعتی محوطه را به آن برگردانده است.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "foundry-offices/model.jpg",
       "simulation": "foundry-offices/simulation.jpg",
@@ -249,11 +249,11 @@
   },
   {
     "slug": "market-hall",
-    "title": "Market Hall",
+    "title": "تالار بازار",
     "category": "commercial",
-    "place": "Town square",
-    "year": 2022,
-    "area": "1,250 m²",
+    "place": "میدان شهر",
+    "year": "۱۴۰۱",
+    "area": "۱۲۵۰ متر مربع",
     "materials": [
       "timber",
       "brick",
@@ -266,17 +266,17 @@
       "acoustics"
     ],
     "services": [
-      "Consultation",
-      "Architectural design",
-      "Engineering",
-      "Implementation"
+      "مشاوره",
+      "طراحی معماری",
+      "مهندسی",
+      "اجرا"
     ],
-    "summary": "A big timber roof over an open market, with a brick hall for the traders behind.",
-    "brief": "Traders had worked under tarpaulins for years and needed cover without losing the open square.",
-    "constraint": "The roof had to feel light from below and still carry heavy winter snow.",
-    "response": "Slender timber columns stand in pairs of rows, and rooflights above the hall pull daylight to the back of the stalls.",
-    "outcome": "The market kept its place on the square. On other days the roof shelters concerts and school events.",
-    "status": "Completed",
+    "summary": "سقف بزرگ چوبی روی بازاری باز، با تالاری آجری پشت آن برای فروشنده‌ها.",
+    "brief": "فروشنده‌ها سال‌ها زیر چادر کار کرده بودند و سرپناهی می‌خواستند که میدان باز را از آن‌ها نگیرد.",
+    "constraint": "سقف باید از پایین سبک دیده می‌شد و بار سنگین برف زمستان را هم تحمل می‌کرد.",
+    "response": "ستون‌های باریک چوبی در ردیف‌های جفت ایستاده‌اند و نورگیرهای بالای تالار، روشنایی را به پشت غرفه‌ها می‌رسانند.",
+    "outcome": "بازار جای خودش را در میدان نگه داشت. روزهای دیگر، زیر همین سقف کنسرت و جشن مدرسه برگزار می‌شود.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "market-hall/model.jpg",
       "simulation": "market-hall/simulation.jpg",
@@ -286,11 +286,11 @@
   },
   {
     "slug": "drum-showroom",
-    "title": "Drum Showroom",
+    "title": "نمایشگاه استوانه",
     "category": "commercial",
-    "place": "Ring road",
-    "year": 2025,
-    "area": "890 m²",
+    "place": "کنار کمربندی",
+    "year": "۱۴۰۴",
+    "area": "۸۹۰ متر مربع",
     "materials": [
       "concrete",
       "steel",
@@ -302,15 +302,15 @@
       "energy"
     ],
     "services": [
-      "Architectural design",
-      "Engineering"
+      "طراحی معماری",
+      "مهندسی"
     ],
-    "summary": "A windowless drum lit from the top, joined to a glazed gallery beside a shallow pool.",
-    "brief": "A furniture maker wanted a building that drivers would remember and visitors would slow down in.",
-    "constraint": "Direct sun fades fabric and wood, but a sealed box would have needed lights on all day.",
-    "response": "The drum takes daylight only through a ring at the top. Pieces that can stand the sun sit in the gallery.",
-    "outcome": "The two spaces are easy to read from the road: one closed, one open, reflected in the pool.",
-    "status": "Completed",
+    "summary": "استوانه‌ای بی‌پنجره با نور از بالا، در کنار گالری شیشه‌ای و حوضی کم‌عمق.",
+    "brief": "یک سازنده‌ی مبلمان ساختمانی می‌خواست که راننده‌ها به یاد بسپارند و بازدیدکننده‌ها در آن مکث کنند.",
+    "constraint": "آفتاب مستقیم رنگ پارچه و چوب را می‌برد، اما جعبه‌ای بسته تمام روز به چراغ نیاز داشت.",
+    "response": "استوانه تنها از حلقه‌ای در بالا نور می‌گیرد. وسایلی که آفتاب را تاب می‌آورند در گالری‌اند.",
+    "outcome": "دو فضا از جاده به‌سادگی خوانده می‌شوند: یکی بسته، یکی باز، و هر دو در آب بازتاب دارند.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "drum-showroom/model.jpg",
       "simulation": "drum-showroom/simulation.jpg",
@@ -320,11 +320,11 @@
   },
   {
     "slug": "reading-room",
-    "title": "Reading Room",
+    "title": "اتاق مطالعه",
     "category": "interior",
-    "place": "Public library",
-    "year": 2024,
-    "area": "96 m²",
+    "place": "کتابخانه‌ی عمومی",
+    "year": "۱۴۰۳",
+    "area": "۹۶ متر مربع",
     "materials": [
       "timber",
       "glass",
@@ -335,15 +335,15 @@
       "acoustics"
     ],
     "services": [
-      "Interior design",
-      "Implementation"
+      "طراحی داخلی",
+      "اجرا"
     ],
-    "summary": "A wall of oak shelves with a seat built into the middle of it.",
-    "brief": "The library asked for one quiet room where people could stay for an afternoon.",
-    "constraint": "Three tall windows gave plenty of light but also glare on the pages.",
-    "response": "Tables sit just beyond the direct sun. The shelves act as an acoustic wall and hold the reading seat.",
-    "outcome": "Readers choose between a bright table and a sheltered seat, and the room stays quiet without signs.",
-    "status": "Completed",
+    "summary": "دیواری از قفسه‌های چوبی با نشیمنی در دل آن.",
+    "brief": "کتابخانه اتاقی آرام می‌خواست که بشود یک بعدازظهر کامل در آن ماند.",
+    "constraint": "سه پنجره‌ی بلند نور فراوان می‌دادند، اما روی صفحه‌ی کتاب هم می‌تابیدند.",
+    "response": "میزها درست بیرون از آفتاب مستقیم‌اند. قفسه‌ها صدا را می‌گیرند و نشیمن مطالعه را در خود جا داده‌اند.",
+    "outcome": "هرکس میان میز روشن و نشیمن دنج انتخاب می‌کند و اتاق بدون هیچ تابلویی ساکت می‌ماند.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "reading-room/model.jpg",
       "simulation": "reading-room/simulation.jpg",
@@ -353,11 +353,11 @@
   },
   {
     "slug": "stone-kitchen",
-    "title": "Stone Kitchen",
+    "title": "آشپزخانه‌ی سنگی",
     "category": "interior",
-    "place": "City apartment",
-    "year": 2023,
-    "area": "42 m²",
+    "place": "آپارتمان شهری",
+    "year": "۱۴۰۲",
+    "area": "۴۲ متر مربع",
     "materials": [
       "stone",
       "timber",
@@ -368,16 +368,16 @@
       "bim"
     ],
     "services": [
-      "Consultation",
-      "Interior design",
-      "Implementation"
+      "مشاوره",
+      "طراحی داخلی",
+      "اجرا"
     ],
-    "summary": "A kitchen arranged around one block of pale stone under a row of small lamps.",
-    "brief": "Two keen cooks wanted to work side by side and talk to guests at the same time.",
-    "constraint": "The flat has one window, and the floor could not carry a solid stone island.",
-    "response": "The island is a steel frame clad in thin stone. Dark green cabinets sit back so the light goes to the worktop.",
-    "outcome": "The island looks solid, weighs a fraction of what it seems to and seats three.",
-    "status": "Completed",
+    "summary": "آشپزخانه‌ای دور یک بلوک سنگ روشن، زیر ردیفی از چراغ‌های کوچک.",
+    "brief": "دو آشپز پرشور می‌خواستند کنار هم کار کنند و هم‌زمان با مهمان‌ها حرف بزنند.",
+    "constraint": "خانه تنها یک پنجره دارد و کف آن وزن یک جزیره‌ی سنگی یکپارچه را تحمل نمی‌کرد.",
+    "response": "جزیره قابی فولادی با روکش سنگ نازک است. کابینت‌های سبز تیره عقب نشسته‌اند تا نور به سطح کار برسد.",
+    "outcome": "جزیره یکپارچه به نظر می‌رسد، وزنش بسیار کمتر از ظاهرش است و جای نشستن سه نفر را دارد.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "stone-kitchen/model.jpg",
       "simulation": "stone-kitchen/simulation.jpg",
@@ -387,11 +387,11 @@
   },
   {
     "slug": "stair-loft",
-    "title": "Stair Loft",
+    "title": "خانه‌ی پله",
     "category": "interior",
-    "place": "Converted warehouse",
-    "year": 2025,
-    "area": "130 m²",
+    "place": "انبار بازسازی‌شده",
+    "year": "۱۴۰۴",
+    "area": "۱۳۰ متر مربع",
     "materials": [
       "brick",
       "timber",
@@ -403,16 +403,16 @@
       "daylight"
     ],
     "services": [
-      "Interior design",
-      "Engineering",
-      "Implementation"
+      "طراحی داخلی",
+      "مهندسی",
+      "اجرا"
     ],
-    "summary": "An open stair and a yellow room placed inside an old brick warehouse.",
-    "brief": "The owner needed a bedroom and a study without dividing the tall main space.",
-    "constraint": "The brick walls are protected, so nothing new could be fixed to them.",
-    "response": "A free-standing yellow volume holds the bathroom and storage. Its roof is the study, reached by a light timber stair.",
-    "outcome": "The old walls stay visible from floor to ceiling and the new parts could be removed without a trace.",
-    "status": "Completed",
+    "summary": "پله‌ای باز و اتاقی زرد در دل یک انبار آجری قدیمی.",
+    "brief": "کارفرما اتاق خواب و اتاق کار می‌خواست، بی‌آنکه فضای بلند اصلی تقسیم شود.",
+    "constraint": "دیوارهای آجری حفاظت‌شده‌اند و هیچ چیز تازه‌ای نباید به آن‌ها وصل می‌شد.",
+    "response": "حجمی زرد و مستقل، حمام و انباری را در خود دارد. سقف آن اتاق کار است و پله‌ای سبک و چوبی به آن می‌رسد.",
+    "outcome": "دیوارهای قدیمی از کف تا سقف پیدا هستند و می‌شود بخش‌های تازه را بدون ردپا برداشت.",
+    "status": "ساخته‌شده",
     "images": {
       "model": "stair-loft/model.jpg",
       "simulation": "stair-loft/simulation.jpg",
