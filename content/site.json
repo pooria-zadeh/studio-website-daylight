@@ -1,0 +1,49 @@
+{
+  "name": "Your Studio",
+  "tagline": "Architecture and engineering",
+  "email": "hello@example.com",
+  "phone": "+00 000 000 000",
+  "address": ["Street name 00", "Postcode, City"],
+  "hours": "Monday to Friday, 9:00 to 17:30",
+  "formEndpoint": "",
+  "sampleNotice": "Sample site: the projects, pictures, people and contact details are placeholders.",
+  "categories": {
+    "house": { "one": "House", "many": "Houses", "intro": "Private homes, from a first look at the plot to the day you get the keys." },
+    "apartment": { "one": "Apartment", "many": "Apartments", "intro": "Shared buildings where every flat still gets its own light, air and privacy." },
+    "commercial": { "one": "Commercial", "many": "Commercial", "intro": "Offices, markets and showrooms that have to work hard from opening day." },
+    "interior": { "one": "Interior", "many": "Interiors", "intro": "Rooms rebuilt from the inside: joinery, light, acoustics and finishes." }
+  },
+  "materials": {
+    "timber": "Timber", "brick": "Brick", "concrete": "Concrete", "stone": "Stone", "steel": "Steel", "glass": "Glass"
+  },
+  "technologies": {
+    "daylight": "Daylight simulation", "energy": "Energy modelling", "structure": "Structural analysis",
+    "wind": "Wind study", "acoustics": "Acoustic modelling", "bim": "BIM coordination"
+  },
+  "services": [
+    { "title": "Consultation", "text": "Bring us a plot, a building or just a question. We visit, look at what is possible and tell you what it is likely to involve.", "get": ["Site visit and written summary", "Planning and budget risks", "A clear next step, even if it is not with us"] },
+    { "title": "Architectural design", "text": "We turn the brief into drawings and models you can walk through, and change them with you until the plan is right.", "get": ["Concept options with models", "Planning drawings", "Detailed construction drawings"] },
+    { "title": "Engineering", "text": "Structure and building services are designed by the same team, at the same table, so the beams and ducts are never a surprise.", "get": ["Structural design and calculations", "Heating, cooling and electrical design", "One coordinated BIM model"] },
+    { "title": "Simulation and testing", "text": "Before anything is built we test daylight, energy, wind and sound, then adjust the design to what the results show.", "get": ["Daylight and overheating studies", "Energy and comfort report", "Before and after comparison"] },
+    { "title": "Interior design", "text": "Joinery, lighting, colour and furniture drawn to the same level of detail as the building around them.", "get": ["Material and colour samples", "Joinery and lighting drawings", "Furniture schedule"] },
+    { "title": "Implementation", "text": "We appoint and manage the builders, check the work on site and hand over a building that matches the drawings.", "get": ["Contractor selection", "Weekly site inspections", "Handover file and aftercare visit"] }
+  ],
+  "about": {
+    "lead": "We are architects and engineers who share one desk, one model and one responsibility: that the finished building does what the drawings promised.",
+    "paragraphs": [
+      "Most projects pass from an architect to an engineer to a contractor, and something is lost each time. We keep the same people on a project from the first conversation to the last inspection.",
+      "Every design is simulated before it is built. We publish the simulation next to the photograph of the finished place, so you can judge for yourself how close we came."
+    ],
+    "principles": [
+      { "title": "Test before building", "text": "Changing a model takes an afternoon. Changing a wall takes a month." },
+      { "title": "Few materials, used well", "text": "A short list of materials for each project, chosen for how they age and how they are repaired." },
+      { "title": "Say the cost early", "text": "Each design stage ends with an updated budget, before the next one starts." }
+    ],
+    "team": [
+      { "name": "Name Surname", "role": "Principal architect" },
+      { "name": "Name Surname", "role": "Structural engineer" },
+      { "name": "Name Surname", "role": "Simulation lead" },
+      { "name": "Name Surname", "role": "Site manager" }
+    ]
+  }
+}

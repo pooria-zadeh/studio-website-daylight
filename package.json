@@ -1,0 +1,13 @@
+{
+  "name": "studio-website-daylight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daylight: a website for an architecture and engineering studio",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js && node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

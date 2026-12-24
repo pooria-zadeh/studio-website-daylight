@@ -1,0 +1,423 @@
+[
+  {
+    "slug": "ridge-house",
+    "title": "Ridge House",
+    "category": "house",
+    "place": "Hill village",
+    "year": 2024,
+    "area": "168 m²",
+    "materials": [
+      "timber",
+      "stone",
+      "steel",
+      "glass"
+    ],
+    "technologies": [
+      "daylight",
+      "energy"
+    ],
+    "services": [
+      "Architectural design",
+      "Engineering",
+      "Implementation"
+    ],
+    "summary": "A long timber house under one steel roof, set on a stone terrace.",
+    "brief": "A family of five wanted every main room to open to the garden without the house feeling like a corridor.",
+    "constraint": "The slope faces south-west, so large windows risked overheating the rooms on summer afternoons.",
+    "response": "We put the living space at the low end, deepened the eaves and moved the biggest window to the gable.",
+    "outcome": "The roof edge shades the glass when the sun is high and lets winter sun reach the back wall.",
+    "status": "Completed",
+    "images": {
+      "model": "ridge-house/model.jpg",
+      "simulation": "ridge-house/simulation.jpg",
+      "built": "ridge-house/built.jpg",
+      "view": "ridge-house/view.jpg"
+    }
+  },
+  {
+    "slug": "court-house",
+    "title": "Court House",
+    "category": "house",
+    "place": "Edge of town",
+    "year": 2023,
+    "area": "214 m²",
+    "materials": [
+      "concrete",
+      "glass",
+      "stone",
+      "timber"
+    ],
+    "technologies": [
+      "daylight",
+      "wind"
+    ],
+    "services": [
+      "Consultation",
+      "Architectural design",
+      "Engineering"
+    ],
+    "summary": "Pale walls folded around a private courtyard with a pool and a single tree.",
+    "brief": "The clients asked for a home with no windows facing the street and no dark rooms inside.",
+    "constraint": "Neighbours overlook the plot on three sides, and a steady wind crosses it from the west.",
+    "response": "The rooms wrap three sides of a courtyard. One wing is taller, which shelters the terrace and brings light in from above.",
+    "outcome": "Every room looks into the courtyard, and the street sees only a quiet wall with one opening.",
+    "status": "Completed",
+    "images": {
+      "model": "court-house/model.jpg",
+      "simulation": "court-house/simulation.jpg",
+      "built": "court-house/built.jpg",
+      "view": "court-house/view.jpg"
+    }
+  },
+  {
+    "slug": "cantilever-house",
+    "title": "Cantilever House",
+    "category": "house",
+    "place": "Steep hillside",
+    "year": 2025,
+    "area": "236 m²",
+    "materials": [
+      "concrete",
+      "timber",
+      "steel",
+      "glass"
+    ],
+    "technologies": [
+      "structure",
+      "daylight",
+      "bim"
+    ],
+    "services": [
+      "Consultation",
+      "Architectural design",
+      "Engineering",
+      "Implementation"
+    ],
+    "summary": "A timber upper floor reaching six metres past the concrete storey below it.",
+    "brief": "The plot had a wide view but only a small area flat enough to build on.",
+    "constraint": "Digging into the slope would have cost more than the house, so the building had to touch the ground lightly.",
+    "response": "A concrete base carries a timber box stiffened by hidden steel frames. The overhang shelters the parking space.",
+    "outcome": "The living room floats over the drive and the hillside below was left as we found it.",
+    "status": "Completed",
+    "images": {
+      "model": "cantilever-house/model.jpg",
+      "simulation": "cantilever-house/simulation.jpg",
+      "built": "cantilever-house/built.jpg",
+      "view": "cantilever-house/view.jpg"
+    }
+  },
+  {
+    "slug": "mill-lane",
+    "title": "Mill Lane Apartments",
+    "category": "apartment",
+    "place": "Old mill district",
+    "year": 2022,
+    "area": "2,140 m²",
+    "materials": [
+      "brick",
+      "steel",
+      "glass"
+    ],
+    "technologies": [
+      "energy",
+      "acoustics",
+      "bim"
+    ],
+    "services": [
+      "Architectural design",
+      "Engineering",
+      "Implementation"
+    ],
+    "summary": "Twenty-four flats above shops, in brick that matches the street around them.",
+    "brief": "The developer needed small, affordable flats that people would want to stay in.",
+    "constraint": "The lane is narrow and busy, so noise and low light were the main problems on the first two floors.",
+    "response": "Deep brick reveals cut the street noise, and balconies are staggered so none shades the window below.",
+    "outcome": "Shops keep the ground floor lit in the evening and each flat has its own outdoor space.",
+    "status": "Completed",
+    "images": {
+      "model": "mill-lane/model.jpg",
+      "simulation": "mill-lane/simulation.jpg",
+      "built": "mill-lane/built.jpg",
+      "view": "mill-lane/view.jpg"
+    }
+  },
+  {
+    "slug": "harbour-terraces",
+    "title": "Harbour Terraces",
+    "category": "apartment",
+    "place": "Waterfront",
+    "year": 2024,
+    "area": "4,860 m²",
+    "materials": [
+      "concrete",
+      "glass",
+      "stone"
+    ],
+    "technologies": [
+      "daylight",
+      "wind",
+      "structure"
+    ],
+    "services": [
+      "Consultation",
+      "Architectural design",
+      "Engineering"
+    ],
+    "summary": "Six storeys that step back from the water, giving each home a planted terrace.",
+    "brief": "The city wanted homes on the quay without a wall of building between the old town and the harbour.",
+    "constraint": "Wind off the water made the first terrace layout uncomfortable for much of the year.",
+    "response": "Each floor steps back and sideways. Planters along the edge slow the wind at sitting height.",
+    "outcome": "The profile follows the hill behind it, and the public path along the quay stays in the sun.",
+    "status": "Completed",
+    "images": {
+      "model": "harbour-terraces/model.jpg",
+      "simulation": "harbour-terraces/simulation.jpg",
+      "built": "harbour-terraces/built.jpg",
+      "view": "harbour-terraces/view.jpg"
+    }
+  },
+  {
+    "slug": "canal-tower",
+    "title": "Canal Tower",
+    "category": "apartment",
+    "place": "Canal side",
+    "year": 2025,
+    "area": "3,320 m²",
+    "materials": [
+      "timber",
+      "brick",
+      "glass"
+    ],
+    "technologies": [
+      "structure",
+      "energy",
+      "wind"
+    ],
+    "services": [
+      "Architectural design",
+      "Engineering",
+      "Implementation"
+    ],
+    "summary": "Nine floors of flats behind a screen of timber fins that shifts from storey to storey.",
+    "brief": "A narrow site beside the canal had room for a tall building with a small footprint.",
+    "constraint": "The lower floors needed privacy from the towpath and the upper floors needed shade.",
+    "response": "The fins are spaced by simulation: close together where the sun or the public is a problem, open where the view matters.",
+    "outcome": "No two floors have the same pattern, yet the whole screen uses one standard timber section.",
+    "status": "Completed",
+    "images": {
+      "model": "canal-tower/model.jpg",
+      "simulation": "canal-tower/simulation.jpg",
+      "built": "canal-tower/built.jpg",
+      "view": "canal-tower/view.jpg"
+    }
+  },
+  {
+    "slug": "foundry-offices",
+    "title": "Foundry Offices",
+    "category": "commercial",
+    "place": "Former foundry yard",
+    "year": 2023,
+    "area": "5,100 m²",
+    "materials": [
+      "steel",
+      "glass",
+      "concrete",
+      "timber"
+    ],
+    "technologies": [
+      "structure",
+      "daylight",
+      "bim"
+    ],
+    "services": [
+      "Architectural design",
+      "Engineering",
+      "Implementation"
+    ],
+    "summary": "Four open floors held up by a painted steel frame on the outside of the building.",
+    "brief": "The tenant wanted floors without columns, so teams could rearrange desks without calling a builder.",
+    "constraint": "The old foundry slab could only carry loads along its edges.",
+    "response": "The structure moved outside. An exposed frame lands on the slab edge and doubles as a support for shading and planting.",
+    "outcome": "The floors are clear from side to side and the frame gives the yard back its industrial scale.",
+    "status": "Completed",
+    "images": {
+      "model": "foundry-offices/model.jpg",
+      "simulation": "foundry-offices/simulation.jpg",
+      "built": "foundry-offices/built.jpg",
+      "view": "foundry-offices/view.jpg"
+    }
+  },
+  {
+    "slug": "market-hall",
+    "title": "Market Hall",
+    "category": "commercial",
+    "place": "Town square",
+    "year": 2022,
+    "area": "1,250 m²",
+    "materials": [
+      "timber",
+      "brick",
+      "glass",
+      "stone"
+    ],
+    "technologies": [
+      "structure",
+      "daylight",
+      "acoustics"
+    ],
+    "services": [
+      "Consultation",
+      "Architectural design",
+      "Engineering",
+      "Implementation"
+    ],
+    "summary": "A big timber roof over an open market, with a brick hall for the traders behind.",
+    "brief": "Traders had worked under tarpaulins for years and needed cover without losing the open square.",
+    "constraint": "The roof had to feel light from below and still carry heavy winter snow.",
+    "response": "Slender timber columns stand in pairs of rows, and rooflights above the hall pull daylight to the back of the stalls.",
+    "outcome": "The market kept its place on the square. On other days the roof shelters concerts and school events.",
+    "status": "Completed",
+    "images": {
+      "model": "market-hall/model.jpg",
+      "simulation": "market-hall/simulation.jpg",
+      "built": "market-hall/built.jpg",
+      "view": "market-hall/view.jpg"
+    }
+  },
+  {
+    "slug": "drum-showroom",
+    "title": "Drum Showroom",
+    "category": "commercial",
+    "place": "Ring road",
+    "year": 2025,
+    "area": "890 m²",
+    "materials": [
+      "concrete",
+      "steel",
+      "glass",
+      "timber"
+    ],
+    "technologies": [
+      "daylight",
+      "energy"
+    ],
+    "services": [
+      "Architectural design",
+      "Engineering"
+    ],
+    "summary": "A windowless drum lit from the top, joined to a glazed gallery beside a shallow pool.",
+    "brief": "A furniture maker wanted a building that drivers would remember and visitors would slow down in.",
+    "constraint": "Direct sun fades fabric and wood, but a sealed box would have needed lights on all day.",
+    "response": "The drum takes daylight only through a ring at the top. Pieces that can stand the sun sit in the gallery.",
+    "outcome": "The two spaces are easy to read from the road: one closed, one open, reflected in the pool.",
+    "status": "Completed",
+    "images": {
+      "model": "drum-showroom/model.jpg",
+      "simulation": "drum-showroom/simulation.jpg",
+      "built": "drum-showroom/built.jpg",
+      "view": "drum-showroom/view.jpg"
+    }
+  },
+  {
+    "slug": "reading-room",
+    "title": "Reading Room",
+    "category": "interior",
+    "place": "Public library",
+    "year": 2024,
+    "area": "96 m²",
+    "materials": [
+      "timber",
+      "glass",
+      "steel"
+    ],
+    "technologies": [
+      "daylight",
+      "acoustics"
+    ],
+    "services": [
+      "Interior design",
+      "Implementation"
+    ],
+    "summary": "A wall of oak shelves with a seat built into the middle of it.",
+    "brief": "The library asked for one quiet room where people could stay for an afternoon.",
+    "constraint": "Three tall windows gave plenty of light but also glare on the pages.",
+    "response": "Tables sit just beyond the direct sun. The shelves act as an acoustic wall and hold the reading seat.",
+    "outcome": "Readers choose between a bright table and a sheltered seat, and the room stays quiet without signs.",
+    "status": "Completed",
+    "images": {
+      "model": "reading-room/model.jpg",
+      "simulation": "reading-room/simulation.jpg",
+      "built": "reading-room/built.jpg",
+      "view": "reading-room/view.jpg"
+    }
+  },
+  {
+    "slug": "stone-kitchen",
+    "title": "Stone Kitchen",
+    "category": "interior",
+    "place": "City apartment",
+    "year": 2023,
+    "area": "42 m²",
+    "materials": [
+      "stone",
+      "timber",
+      "glass"
+    ],
+    "technologies": [
+      "daylight",
+      "bim"
+    ],
+    "services": [
+      "Consultation",
+      "Interior design",
+      "Implementation"
+    ],
+    "summary": "A kitchen arranged around one block of pale stone under a row of small lamps.",
+    "brief": "Two keen cooks wanted to work side by side and talk to guests at the same time.",
+    "constraint": "The flat has one window, and the floor could not carry a solid stone island.",
+    "response": "The island is a steel frame clad in thin stone. Dark green cabinets sit back so the light goes to the worktop.",
+    "outcome": "The island looks solid, weighs a fraction of what it seems to and seats three.",
+    "status": "Completed",
+    "images": {
+      "model": "stone-kitchen/model.jpg",
+      "simulation": "stone-kitchen/simulation.jpg",
+      "built": "stone-kitchen/built.jpg",
+      "view": "stone-kitchen/view.jpg"
+    }
+  },
+  {
+    "slug": "stair-loft",
+    "title": "Stair Loft",
+    "category": "interior",
+    "place": "Converted warehouse",
+    "year": 2025,
+    "area": "130 m²",
+    "materials": [
+      "brick",
+      "timber",
+      "steel",
+      "glass"
+    ],
+    "technologies": [
+      "structure",
+      "daylight"
+    ],
+    "services": [
+      "Interior design",
+      "Engineering",
+      "Implementation"
+    ],
+    "summary": "An open stair and a yellow room placed inside an old brick warehouse.",
+    "brief": "The owner needed a bedroom and a study without dividing the tall main space.",
+    "constraint": "The brick walls are protected, so nothing new could be fixed to them.",
+    "response": "A free-standing yellow volume holds the bathroom and storage. Its roof is the study, reached by a light timber stair.",
+    "outcome": "The old walls stay visible from floor to ceiling and the new parts could be removed without a trace.",
+    "status": "Completed",
+    "images": {
+      "model": "stair-loft/model.jpg",
+      "simulation": "stair-loft/simulation.jpg",
+      "built": "stair-loft/built.jpg",
+      "view": "stair-loft/view.jpg"
+    }
+  }
+]
